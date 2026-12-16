@@ -1,6 +1,6 @@
 ### Hi there, I'm Refat 👋
 
-I am a **Cybersecurity Enthusiast** & **Bug Bounty Learner** passionate about web application security, Linux environments, and building security automation tools with Python.
+Security researcher working on bug bounty hunting, web application pentesting, and recon. I spend most of my time in Linux and write Python scripts to automate repetitive security checks.
 
 ---
 
@@ -15,9 +15,11 @@ I am a **Cybersecurity Enthusiast** & **Bug Bounty Learner** passionate about we
 ### 📌 Featured Projects
 * **[Simple Port Scanner](https://github.com/refat-sec/simple-port-scanner):** A lightweight TCP port scanner built in Python for basic network reconnaissance.
 * **[Password Generator](https://github.com/refat-sec/password-generator):** A Python utility to generate strong, randomized passwords.
+* **[HTTP Security Header & Tech-Stack Auditor](https://github.com/refat-sec/security-header-auditor):** A Python CLI tool to audit HTTP security headers and spot server technology leaks.
 
 ---
 
 ### 🎯 Current Focus
-* Practicing passive reconnaissance and attack surface mapping.
-* Writing custom Python scripts to automate repetitive security tasks.
+* Practicing **bug bounty hunting** and **web application penetration testing** across authorized targets and labs.
+* Performing **reconnaissance** and **attack surface mapping** to identify exposed assets and security misconfigurations.
+* Building lightweight **Python security tools** to streamline recon and vulnerability assessment workflows.
