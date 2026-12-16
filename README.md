@@ -5,7 +5,7 @@ Security researcher working on bug bounty hunting, web application pentesting, a
 ---
 
 ### 🛠️ Skills & Tools
-* **Operating Systems:** Kali Linux, Linux Administration
+* **Operating Systems:** Kali Linux, Linux Administration, Windows, Windows Troubleshooting 
 * **Programming & Scripting:** Python, Bash
 * **Reconnaissance & Web Security:** Burp Suite, WHOIS, DIG, `crt.sh`, WhatWeb, Wappalyzer
 * **Platforms:** HackerOne, Bugcrowd
